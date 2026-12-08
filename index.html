@@ -20,27 +20,22 @@
   :root { --navy: #1B2A41; --ink: #1A1A1A;  }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #FFFFFF; }
-  body {
-    font-family: "Libre Baskerville", "Times New Roman", serif;
+  body { font-family: "Libre Baskerville", "Times New Roman", serif;
     -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
-    color: var(--ink);
-    min-height: 100vh;
-    padding: 56px 80px 56px;
-    display: flex; flex-direction: column;
-  }
-  .mark { margin: 0; font-weight: 400; display: flex; align-items: center; gap: 22px; color: var(--navy);
+    color: var(--ink); margin: 0; }
+  .mark { position: absolute; top: 56px; left: 80px; margin: 0; font-weight: 400; display: flex; align-items: center; gap: 22px; color: var(--navy);
     font-size: 17px; letter-spacing: 0.32em; text-transform: uppercase; line-height: 1; }
   .mark .ring { width: 56px; height: 56px; flex: none; }
-  main { max-width: 620px; margin: 0; padding-top: clamp(56px, 12vh, 120px); flex: 1; }
+  main { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 150px 32px; box-sizing: border-box; }
+  .copy { width: 100%; max-width: 620px; text-align: left; }
   .lead { font-size: 22px; line-height: 34px; letter-spacing: -0.005em; color: var(--navy); margin: 0 0 34px; }
   p { font-size: 14px; line-height: 25px; margin: 0 0 22px; }
   .contact { font-size: 14px; line-height: 22px; margin: 38px 0 0; }
   .contact a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(26,26,26,.25); padding-bottom: 1px; }
   .contact a:hover { border-bottom-color: rgba(26,26,26,.6); }
   @media (max-width: 700px) {
-    body { padding: 40px 28px 28px; }
-    .mark { font-size: 12px; gap: 16px; } .mark .ring { width: 44px; height: 44px; }
-    main { padding-top: 56px; }
+    .mark { top: 36px; left: 28px; font-size: 12px; gap: 16px; } .mark .ring { width: 44px; height: 44px; }
+    main { padding: 120px 28px; }
     .lead { font-size: 19px; line-height: 30px; margin-bottom: 26px; }
     p { font-size: 14px; line-height: 24px; }
   }
@@ -49,11 +44,13 @@
 <body>
 <h1 class="mark"><svg class="ring" viewBox="0 0 1000 1000" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="500" cy="500" r="482" fill="none" stroke="currentColor" stroke-width="20"/><text x="509" y="500" text-anchor="middle" dominant-baseline="central" font-family="Libre Baskerville, Times New Roman, serif" font-size="270" letter-spacing="18" fill="currentColor">MAA</text></svg><span>Moody Art Advisory</span></h1>
 <main>
+<div class="copy">
   <p class="lead">Moody Art Advisory guides private and institutional clients through acquisition, collection strategy and the long-term care of a collection. We work with collectors at every stage, from a first serious purchase to a collection built over many years.</p>
 
   <p>Our experience comes from two decades inside the contemporary art market, working directly with artists on the production and exhibition of their work, and presenting it to collectors in galleries and at art fairs around the world. We know the life of a work: how it is made, shown, placed and cared for. With that knowledge, we manage acquisitions end to end, and in confidence.</p>
 
   <p class="contact"><a href="mailto:maa@moodyartadvisory.com">maa@moodyartadvisory.com</a></p>
+</div>
 </main>
 </body>
 </html>
